@@ -29,7 +29,7 @@ function M.lspconf()
             "tailwindcss",
             "ansiblels",
             "clangd",
-            "gh-actions-language-server"
+            "gh_actions_ls"
         },
         automatic_enable = true
     })
@@ -105,10 +105,9 @@ function M.cloudformationlsp()
 
         filetypes = {
             "json",
-            "yaml",
-            "yml",
             "cfn",
             "template",
+            "yaml"
         },
 
         root_dir = function(bufnr, on_dir)
