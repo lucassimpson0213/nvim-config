@@ -1,3 +1,6 @@
+
+
+
 vim.g.mapleader = " "
 vim.keymap.set("n", "<leader>pv", vim.cmd.Ex)
 --vim.api.nvim_set_keymap("n", "<leader>tf", "<Plug>PlenaryTestFile", { noremap = false, silent = false, desc = "Run Plenary Test File" })
@@ -14,7 +17,7 @@ end, { desc = "Search symbols" })
 
 
 vim.keymap.set("n", "<leader>pl", function()
-    require("lsp_picker").open()
+    require("lucassimpson.lsp_picker").open()
 end, { desc = "Pick LSP Actions" })
 
 
