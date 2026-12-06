@@ -61,7 +61,7 @@ function M.lspconf()
             "tailwindcss",
             "ansiblels",
             "clangd", 
-            "gopls"
+            
 
 
         },

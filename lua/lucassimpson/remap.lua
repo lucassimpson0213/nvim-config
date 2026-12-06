@@ -13,6 +13,11 @@ vim.keymap.set("n", "<leader>ps", function()
 end, { desc = "Search symbols" })
 
 
+vim.keymap.set("n", "<leader>pl", function()
+    require("lsp_picker").open()
+end, { desc = "Pick LSP Actions" })
+
+
 vim.keymap.set("x", "<leader>pa", [["_dP]], { desc = "Paste Without Losing Clipboard" })
 vim.keymap.set({ "n", "v" }, "<leader>y", [["+y]], { desc = "Yank to System Clipboard" })
 vim.keymap.set("n", "<leader>Y", [["+Y]], { desc = "Yank Line to System Clipboard" })

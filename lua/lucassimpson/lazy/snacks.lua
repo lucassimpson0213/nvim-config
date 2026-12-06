@@ -17,6 +17,14 @@ return {
             preset = {
                 keys = {
                     {
+                        icon = "󰒋 ",
+                        key = "l",
+                        desc = "LSP Actions (<leader>pl)",
+                        action = function()
+                            require("lsp_picker").open()
+                        end,
+                    },
+                    {
                         icon = "󰒕 ",
                         key = "s",
                         desc = "Symbols (<leader>ps)",
