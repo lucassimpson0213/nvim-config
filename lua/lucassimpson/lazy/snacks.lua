@@ -17,12 +17,11 @@ return {
             preset = {
                 keys = {
                     {
-                        icon = " ",
-                        key = "o",
-                        desc = "Org Capture",
+                        icon = "󰒕 ",
+                        key = "s",
+                        desc = "Symbols (<leader>ps)",
                         action = function()
-                            vim.cmd("vsplit")
-                            vim.cmd("terminal doom emacs")
+                            require("aerial").snacks_picker()
                         end,
                     },
                     {

@@ -8,7 +8,9 @@ vim.keymap.set("n", "n", "nzzzv", { desc = "Next Search Result Centered" })
 vim.keymap.set("n", "N", "Nzzzv", { desc = "Prev Search Result Centered" })
 vim.keymap.set("n", "=ap", "ma=ap'a", { desc = "Auto Indent Paragraph" })
 vim.keymap.set("n", "<leader>zig", "<cmd>LspRestart<cr>", { desc = "Restart LSP" })
-
+vim.keymap.set("n", "<leader>ps", function()
+    require("aerial").snacks_picker()
+end, { desc = "Search symbols" })
 
 
 vim.keymap.set("x", "<leader>pa", [["_dP]], { desc = "Paste Without Losing Clipboard" })
