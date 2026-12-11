@@ -26,6 +26,8 @@ end
 
 vim.o.guifont = "Iosevka:h13,JetBrainsMono Nerd Font:h13"
 
+vim.cmd('colorscheme github_dark_default')
+
 
 
 
