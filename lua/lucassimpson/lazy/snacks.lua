@@ -44,9 +44,9 @@ return {
                     {
                         icon = "",
                         key = "g",
-                        desc = "Lazygit",
+                        desc = "Neogit (leader<ng>)",
                         action = function()
-                            Snacks.lazygit()
+                            require('neogit').open()
                         end,
                     },
                     {
